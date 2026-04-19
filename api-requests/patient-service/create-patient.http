@@ -1,0 +1,13 @@
+### creates a new patient entity
+POST http://localhost:8080/patients
+Content-Type: application/json
+
+{
+ "name": "Farhan Akhtar",
+  "email": "test@example.com",
+  "address": "mumbai",
+  "dateOfBirth": "1987-08-12",
+  "registeredDate": "2025-06-25"
+}
+
+###

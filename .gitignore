@@ -1,0 +1,100 @@
+############################
+# 🔹 Java / Spring Boot
+############################
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+############################
+# 🔹 Maven
+############################
+.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+############################
+# 🔹 Gradle (if used anywhere)
+############################
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+############################
+# 🔹 Logs
+############################
+logs/
+*.log
+*.out
+
+############################
+# 🔹 OS Files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# 🔹 IDE - IntelliJ
+############################
+.idea/
+*.iml
+out/
+
+############################
+# 🔹 IDE - Eclipse
+############################
+.project
+.classpath
+.settings/
+
+############################
+# 🔹 VS Code
+############################
+.vscode/
+
+############################
+# 🔹 Environment & Secrets
+############################
+.env
+.env.*
+application-local.yml
+application-dev.yml
+application-prod.yml
+*.properties
+
+# BUT allow default config
+!src/main/resources/application.yml
+!src/main/resources/application.properties
+
+# Sensitive keys and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+############################
+# 🔹 Docker
+############################
+docker-compose.override.yml
+
+############################
+# 🔹 Node (if frontend exists)
+############################
+node_modules/
+dist/
+build/
+
+############################
+# 🔹 Test / Coverage
+############################
+coverage/
+*.exec
+
+############################
+# 🔹 Misc
+############################
+*.swp
+*.swo
